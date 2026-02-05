@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    
+    <!-- Homepage -->
+    <url>
+        <loc>https://www.cv666com.org/</loc>
+        <lastmod>2026-02-05</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>1.0</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.cv666com.org/"/>
+        <xhtml:link rel="alternate" hreflang="bn" href="https://www.cv666com.org/bn"/>
+        
+        <!-- Main images on homepage -->
+        <image:image>
+            <image:loc>https://www.cv666com.org/images/hero-banner.webp</image:loc>
+            <image:title>CV666 Mobile Gaming Platform</image:title>
+            <image:caption>Best Online Lottery and Casino Platform in Bangladesh</image:caption>
+        </image:image>
+        
+        <image:image>
+            <image:loc>https://www.cv666com.org/images/logo.png</image:loc>
+            <image:title>CV666 Logo</image:title>
+        </image:image>
+    </url>
+    
+    <!-- Games Section -->
+    <url>
+        <loc>https://www.cv666com.org/#games</loc>
+        <lastmod>2026-02-05</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+        
+        <image:image>
+            <image:loc>https://www.cv666com.org/images/game1.webp</image:loc>
+            <image:title>3D Lottery Game</image:title>
+        </image:image>
+        
+        <image:image>
+            <image:loc>https://www.cv666com.org/images/game2.webp</image:loc>
+            <image:title>Crazy Time Live Casino</image:title>
+        </image:image>
+        
+        <image:image>
+            <image:loc>https://www.cv666com.org/images/game3.webp</image:loc>
+            <image:title>Money Coming Slot Game</image:title>
+        </image:image>
+        
+        <image:image>
+            <image:loc>https://www.cv666com.org/images/game4.jpg</image:loc>
+            <image:title>Live Baccarat</image:title>
+        </image:image>
+    </url>
+    
+    <!-- Promotions Section -->
+    <url>
+        <loc>https://www.cv666com.org/#promotions</loc>
+        <lastmod>2026-02-05</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        
+        <image:image>
+            <image:loc>https://www.cv666com.org/images/welcomebonus.png</image:loc>
+            <image:title>CV666 Welcome Bonus</image:title>
+        </image:image>
+        
+        <image:image>
+            <image:loc>https://www.cv666com.org/images/dailycomeback.png</image:loc>
+            <image:title>Daily Cashback</image:title>
+        </image:image>
+        
+        <image:image>
+            <image:loc>https://www.cv666com.org/images/ReferralBonus.jpg</image:loc>
+            <image:title>Referral Bonus Program</image:title>
+        </image:image>
+    </url>
+    
+    <!-- How to Play Section -->
+    <url>
+        <loc>https://www.cv666com.org/#how-to</loc>
+        <lastmod>2026-02-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <!-- App Download Section -->
+    <url>
+        <loc>https://www.cv666com.org/#download</loc>
+        <lastmod>2026-02-05</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <!-- Bengali Version (if exists) -->
+    <url>
+        <loc>https://www.cv666com.org/bn</loc>
+        <lastmod>2026-02-05</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.cv666com.org/"/>
+        <xhtml:link rel="alternate" hreflang="bn" href="https://www.cv666com.org/bn"/>
+    </url>
+    
+</urlset>

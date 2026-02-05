@@ -1,0 +1,17 @@
+# security.txt
+# Security contact information for CV666
+
+Contact: mailto:security@cv666com.org
+Contact: https://www.cv666com.org/contact
+Expires: 2027-02-05T00:00:00.000Z
+Preferred-Languages: en, bn
+Canonical: https://www.cv666com.org/.well-known/security.txt
+
+# Policy
+Policy: https://www.cv666com.org/security-policy
+
+# Acknowledgments
+Acknowledgments: https://www.cv666com.org/security-acknowledgments
+
+# Hiring
+Hiring: https://www.cv666com.org/careers

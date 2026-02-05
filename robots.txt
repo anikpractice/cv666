@@ -1,0 +1,75 @@
+# robots.txt for CV666 - Online Gaming Platform
+# Website: https://www.cv666com.org
+# Last Updated: February 5, 2026
+
+# Allow all major search engines to crawl the site
+User-agent: *
+Allow: /
+
+# Allow specific crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /images/
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+# Block access to private/admin areas (if any exist)
+Disallow: /admin/
+Disallow: /user/
+Disallow: /private/
+Disallow: /api/
+Disallow: /cgi-bin/
+Disallow: /*.php$
+Disallow: /login
+Disallow: /register
+Disallow: /account/
+
+# Block duplicate content parameters
+Disallow: /*?*utm_source=
+Disallow: /*?*utm_medium=
+Disallow: /*?*utm_campaign=
+Disallow: /*?ref=
+Disallow: /*?session=
+
+# Allow images for search engines
+Allow: /images/*.webp
+Allow: /images/*.png
+Allow: /images/*.jpg
+Allow: /images/*.jpeg
+Allow: /images/*.gif
+
+# Allow CSS and JavaScript for proper rendering
+Allow: /*.css
+Allow: /*.js
+
+# Block bad bots and scrapers
+User-agent: AhrefsBot
+Crawl-delay: 10
+
+User-agent: SemrushBot
+Crawl-delay: 10
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+# Crawl delay for aggressive crawlers
+User-agent: *
+Crawl-delay: 1
+
+# Sitemap location (create this file for better SEO)
+Sitemap: https://www.cv666com.org/sitemap.xml
+
+# Host directive (use primary domain)
+Host: https://www.cv666com.org

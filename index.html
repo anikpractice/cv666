@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- 1. Technical SEO & Bots -->
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow">
+    <meta name="bingbot" content="index, follow">
+    <meta name="theme-color" content="#050b14">
+    <meta name="author" content="CV666 Official">
+    <meta name="revisit-after" content="7 days">
+    
+    <!-- Canonical & Alternate -->
+    <link rel="canonical" href="https://www.cv666com.org">
+    <link rel="alternate" hreflang="en" href="https://www.cv666com.org">
+    <link rel="alternate" hreflang="bn" href="https://www.cv666com.org/bn">
+    <link rel="icon" href="images/fav-icon.png" type="image/png">
+    
+    <!-- PWA Manifest & Icons -->
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/icon-192x192.png">
+    <meta name="msapplication-TileColor" content="#050b14">
+    
+    <!-- 2. Meta Tags for SEO -->
+    <title>CV666 BD | Official Lottery & Casino Platform | Taka Earning</title>
+    <meta name="description" content="Play CV666 - The Best Online Gaming Platform in Bangladesh. Bkash/Nagad Support. Win 3D Lottery, Slots, and Live Games. Download App Now!">
+    <meta name="keywords" content="CV666, CV666 Bangladesh, CV666 login, CV666 app, online lottery, 3D lottery, Wingo games, color prediction, baccarat, slots, Taka earning, online casino, gaming platform, mobile app">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.cv666com.org">
+    <meta property="og:title" content="CV666 BD | Official Lottery & Casino Platform">
+    <meta property="og:description" content="Play CV666 - The Best Online Gaming Platform in Bangladesh. Join 1 Million+ Winners. Instant Withdrawals via Bkash/Nagad.">
+    <meta property="og:image" content="images/hero-banner.webp">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.cv666com.org">
+    <meta property="twitter:title" content="CV666 BD | Official Lottery & Casino Platform">
+    <meta property="twitter:description" content="Play CV666 - The Best Online Gaming Platform in Bangladesh.">
+    <meta property="twitter:image" content="images/hero-banner.webp">
+    
+    <!-- 3. Performance: Preload Critical Assets (LCP) -->
+    <link rel="preload" as="image" href="images/hero-banner.webp" fetchpriority="high">
+    
+    <!-- DNS Prefetch -->
+    <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet"></noscript>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Theme Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        gaming: ['Rajdhani', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#050b14',     
+                            card: '#0f172a',     
+                            gold: '#FFD700',     
+                            neon: '#00ff9d',     
+                            purple: '#7c3aed',   
+                            red: '#ef4444'       
+                        }
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                        'marquee': 'marquee 25s linear infinite',
+                    },
+                    keyframes: {
+                        glow: {
+                            '0%': { boxShadow: '0 0 5px #FFD700' },
+                            '100%': { boxShadow: '0 0 20px #FFD700, 0 0 10px #FFD700' }
+                        },
+                        marquee: {
+                            '0%': { transform: 'translateX(100%)' },
+                            '100%': { transform: 'translateX(-100%)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Critical CSS */
+        body {
+            background-color: #050b14;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(124, 58, 237, 0.15) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(0, 255, 157, 0.1) 0px, transparent 50%);
+            background-attachment: fixed;
+            color: #d1d5db;
+        }
+        
+        .glass {
+            background: rgba(5, 11, 20, 0.85);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .nav-link.active {
+            color: #FFD700 !important;
+            border-bottom: 2px solid #FFD700;
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #020617; }
+        ::-webkit-scrollbar-thumb { background: #7c3aed; border-radius: 4px; }
+        
+        /* Button fallback (if Tailwind is slow/not loaded) */
+        .cta-primary {
+            display: inline-block;
+            background: linear-gradient(90deg, #06b6d4 0%, #8b5cf6 50%, #ec4899 100%);
+            color: #0b1020;
+            font-weight: 800;
+            padding: 12px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            box-shadow: 0 10px 30px rgba(236, 72, 153, 0.35);
+        }
+        .cta-primary:hover { filter: brightness(1.05); }
+        
+        /* Render Performance */
+        section:not(#home) { content-visibility: auto; contain-intrinsic-size: 0 500px; }
+        img { contain: layout style paint; }
+    </style>
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "CV666",
+      "url": "https://www.cv666com.org",
+      "logo": "https://www.cv666com.org/images/logo.png",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Customer Support",
+        "availableLanguage": "en"
+      }
+    }
+    </script>
+</head>
+<body class="font-sans antialiased overflow-x-hidden">
+
+    <!-- MARQUEE NOTICE BAR -->
+    <div class="bg-brand-purple/20 border-b border-brand-purple/30 text-white text-sm py-2 overflow-hidden relative z-50">
+        <div class="whitespace-nowrap animate-marquee font-gaming tracking-wider">
+            📢 Welcome to CV666! BD's #1 Trusted Platform. ৳500 Welcome Bonus on First Deposit! 🏆 Withdrawals via Bkash/Nagad processed in 5 minutes! 🚀 Play Responsibly.
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav id="navbar" class="fixed w-full z-40 transition-all duration-300 glass top-[38px]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-2 group">
+                    <div class="relative w-10 h-10 flex items-center justify-center bg-brand-gold rounded-lg font-black text-black text-xl shadow-[0_0_15px_#FFD700] group-hover:scale-110 transition">
+                        CV
+                    </div>
+                    <span class="text-2xl font-gaming font-bold text-white tracking-widest">CV<span class="text-brand-gold">666</span></span>
+                </a>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex space-x-8">
+                    <a href="#home" class="nav-link text-white hover:text-brand-gold font-bold uppercase text-sm tracking-wide py-6 transition">Home</a>
+                    <a href="#games" class="nav-link text-white hover:text-brand-gold font-bold uppercase text-sm tracking-wide py-6 transition">All Games</a>
+                    <a href="#promotions" class="nav-link text-white hover:text-brand-gold font-bold uppercase text-sm tracking-wide py-6 transition">Promotions</a>
+                    <a href="#how-to" class="nav-link text-white hover:text-brand-gold font-bold uppercase text-sm tracking-wide py-6 transition">How to Play</a>
+                    <a href="#download" class="nav-link text-white hover:text-brand-gold font-bold uppercase text-sm tracking-wide py-6 transition">App</a>
+                </div>
+
+                <!-- Action Button -->
+                <div class="flex items-center gap-3">
+                    <a href="https://www.cv666com.org/register?r=rtz7656" class="hidden md:block text-white border border-white/60 hover:bg-white/10 px-4 py-2 rounded font-bold transition">Sign In</a>
+                    <a href="https://www.cv666com.org/register?r=rtz7656" class="bg-cyan-400 text-black font-black px-6 py-2 rounded shadow-lg shadow-cyan-400/40 hover:bg-fuchsia-500 hover:text-white hover:shadow-fuchsia-500/50 transform hover:scale-105 transition">
+                        REGISTER
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative pt-40 pb-20 overflow-hidden min-h-screen flex items-center">
+        <!-- Background Elements -->
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-brand-purple/20 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-brand-neon/10 rounded-full blur-[100px]"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Text Content -->
+                <div class="text-center lg:text-left space-y-6">
+                    <h1 class="text-5xl lg:text-7xl font-gaming font-bold text-white leading-tight">
+                        <span class="text-brand-gold">CV666</span> - THE FUTURE OF <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-gold to-yellow-300 drop-shadow-[0_0_10px_rgba(255,215,0,0.5)]">ONLINE GAMING</span>
+                    </h1>
+                    <p class="text-lg text-gray-400 max-w-lg mx-auto lg:mx-0">
+                        Experience the thrill of CV666. 3D Lottery, Slots, and Live Casino with instant withdrawal via Bkash & Nagad. Join 1 Million+ winners today.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
+                        <a href="https://www.cv666com.org/register?r=rtz7656" class="cta-primary relative px-8 py-4 bg-gradient-to-r from-fuchsia-500 via-purple-500 to-cyan-400 text-white font-black rounded-sm group overflow-hidden" style="background:linear-gradient(90deg,#06b6d4 0%,#8b5cf6 50%,#ec4899 100%);color:#0b1020;box-shadow:0 10px 30px rgba(236,72,153,.35);">
+                            <span class="absolute inset-0 bg-white/40 translate-x-[-100%] group-hover:translate-x-[100%] transition duration-500 transform skew-x-12 z-0" style="position:absolute;inset:0;z-index:0;"></span>
+                            <span class="relative z-10">PLAY NOW</span>
+                        </a>
+                        <a href="#promotions" class="px-8 py-4 border border-cyan-400 text-cyan-300 font-bold rounded-sm hover:border-fuchsia-400 hover:text-fuchsia-300 transition">
+                            SEE OFFERS
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Image/Graphic -->
+                <div class="relative">
+                    <div class="relative z-10 animate-[float_6s_ease-in-out_infinite]">
+                        <img src="images/hero-banner.webp" alt="CV666 Mobile Gaming" width="600" height="800" fetchpriority="high" class="w-full max-w-lg mx-auto rounded-xl border-2 border-brand-purple/50 shadow-[0_0_50px_rgba(124,58,237,0.4)]">
+                    </div>
+                    <!-- Decorative Circle behind image -->
+                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-brand-purple/20 rounded-full blur-3xl -z-10"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROMOTIONS -->
+    <section id="promotions" class="py-20 bg-brand-card/30 relative">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-brand-neon font-bold tracking-widest uppercase text-sm">Bonuses For You</span>
+                <h2 class="text-4xl md:text-5xl font-gaming font-bold text-white mt-2">EXCLUSIVE <span class="text-brand-gold">OFFERS</span></h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Promo Card 1 -->
+                <div class="bg-gradient-to-b from-brand-card to-[#0a0f1d] border border-gray-800 p-6 rounded-xl hover:border-brand-gold transition duration-300 group">
+                    <div class="h-40 bg-gray-800 rounded-lg mb-6 overflow-hidden relative">
+                        <img src="images/welcomebonus.png" alt="CV666 Welcome Bonus" width="400" height="160" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <h3 class="text-2xl font-bold text-white group-hover:text-brand-gold transition">Welcome Bonus</h3>
+                    <p class="text-gray-400 mt-2 text-sm">Register today and get up to 100% bonus on your first deposit. Minimum deposit 500 BDT.</p>
+                    <a href="https://www.cv666com.org/register?r=rtz7656" class="mt-4 inline-block text-cyan-300 font-bold text-sm uppercase tracking-wide hover:text-cyan-200 hover:underline">Claim Bonus →</a>
+                </div>
+
+                <!-- Promo Card 2 -->
+                <div class="bg-gradient-to-b from-brand-card to-[#0a0f1d] border border-gray-800 p-6 rounded-xl hover:border-brand-neon transition duration-300 group">
+                    <div class="h-40 bg-gray-800 rounded-lg mb-6 overflow-hidden relative">
+                        <img src="images/dailycomeback.png" alt="CV666 Daily Cashback" width="400" height="160" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <h3 class="text-2xl font-bold text-white group-hover:text-brand-neon transition">Daily Cashback</h3>
+                    <p class="text-gray-400 mt-2 text-sm">Don't worry about losses. We return up to 5% of your daily losses every morning automatically.</p>
+                    <a href="https://www.cv666com.org/register?r=rtz7656" class="mt-4 inline-block text-fuchsia-300 font-bold text-sm uppercase tracking-wide hover:text-fuchsia-200 hover:underline">See Details →</a>
+                </div>
+
+                <!-- Promo Card 3 -->
+                <div class="bg-gradient-to-b from-brand-card to-[#0a0f1d] border border-gray-800 p-6 rounded-xl hover:border-brand-purple transition duration-300 group">
+                    <div class="h-40 bg-gray-800 rounded-lg mb-6 overflow-hidden relative">
+                        <img src="images/ReferralBonus.jpg" alt="CV666 Referral Bonus" width="400" height="160" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <h3 class="text-2xl font-bold text-white group-hover:text-brand-purple transition">Referral Bonus</h3>
+                    <p class="text-gray-400 mt-2 text-sm">Invite friends to CV666. You get a commission on every bet they place. Lifetime income opportunity!</p>
+                    <a href="https://www.cv666com.org/register?r=rtz7656" class="mt-4 inline-block text-cyan-300 font-bold text-sm uppercase tracking-wide hover:text-cyan-200 hover:underline">Get Referral →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BANNER SLIDER -->
+    <section class="py-20 bg-gradient-to-b from-brand-card/30 to-[#080e1b] relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="text-brand-neon font-bold tracking-widest uppercase text-sm">Exciting Updates</span>
+                <h2 class="text-4xl md:text-5xl font-gaming font-bold text-white mt-2">LATEST <span class="text-brand-gold">PROMOTIONS</span></h2>
+            </div>
+            
+            <div class="relative">
+                <div id="bannerSlider" class="overflow-hidden rounded-2xl shadow-2xl border border-brand-gold/30">
+                    <div id="sliderTrack" class="flex transition-transform duration-500 ease-in-out">
+                        <div class="min-w-full"><img src="images/banner1.png" alt="CV666 Promo 1" width="1200" height="400" loading="lazy" class="w-full h-auto"></div>
+                        <div class="min-w-full"><img src="images/banner2.png" alt="CV666 Promo 2" width="1200" height="400" loading="lazy" class="w-full h-auto"></div>
+                        <div class="min-w-full"><img src="images/banner3.png" alt="CV666 Promo 3" width="1200" height="400" loading="lazy" class="w-full h-auto"></div>
+                        <div class="min-w-full"><img src="images/banner4.png" alt="CV666 Promo 4" width="1200" height="400" loading="lazy" class="w-full h-auto"></div>
+                        <div class="min-w-full"><img src="images/banner5.png" alt="CV666 Promo 5" width="1200" height="400" loading="lazy" class="w-full h-auto"></div>
+                        <div class="min-w-full"><img src="images/banner6.png" alt="CV666 Promo 6" width="1200" height="400" loading="lazy" class="w-full h-auto"></div>
+                        <div class="min-w-full"><img src="images/banner7.jpg" alt="CV666 Promo 7" width="1200" height="400" loading="lazy" class="w-full h-auto"></div>
+                        <div class="min-w-full"><img src="images/banner8.png" alt="CV666 Promo 8" width="1200" height="400" loading="lazy" class="w-full h-auto"></div>
+                    </div>
+                </div>
+                
+                <!-- Nav Buttons -->
+                <button id="prevBtn" class="absolute left-4 top-1/2 -translate-y-1/2 bg-black/70 hover:bg-fuchsia-500 text-white w-12 h-12 rounded-full flex items-center justify-center transition z-10">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                </button>
+                <button id="nextBtn" class="absolute right-4 top-1/2 -translate-y-1/2 bg-black/70 hover:bg-fuchsia-500 text-white w-12 h-12 rounded-full flex items-center justify-center transition z-10">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </button>
+                
+                <!-- Dots -->
+                <div class="flex justify-center gap-2 mt-6">
+                    <button class="slider-dot w-3 h-3 rounded-full bg-fuchsia-500" data-slide="0"></button>
+                    <button class="slider-dot w-3 h-3 rounded-full bg-gray-600 hover:bg-fuchsia-500 transition" data-slide="1"></button>
+                    <button class="slider-dot w-3 h-3 rounded-full bg-gray-600 hover:bg-fuchsia-500 transition" data-slide="2"></button>
+                    <button class="slider-dot w-3 h-3 rounded-full bg-gray-600 hover:bg-fuchsia-500 transition" data-slide="3"></button>
+                    <button class="slider-dot w-3 h-3 rounded-full bg-gray-600 hover:bg-fuchsia-500 transition" data-slide="4"></button>
+                    <button class="slider-dot w-3 h-3 rounded-full bg-gray-600 hover:bg-fuchsia-500 transition" data-slide="5"></button>
+                    <button class="slider-dot w-3 h-3 rounded-full bg-gray-600 hover:bg-fuchsia-500 transition" data-slide="6"></button>
+                    <button class="slider-dot w-3 h-3 rounded-full bg-gray-600 hover:bg-fuchsia-500 transition" data-slide="7"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REFERRAL & VIP -->
+    <section class="py-20 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-brand-gold/5 via-transparent to-brand-neon/5"></div>
+        <div class="absolute top-0 left-1/4 w-96 h-96 bg-brand-neon/10 rounded-full blur-[120px] -z-10"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <div class="text-center mb-16">
+                <span class="text-brand-gold font-bold tracking-widest uppercase text-sm">EARN MORE TOGETHER</span>
+                <h2 class="text-4xl md:text-5xl font-gaming font-bold text-white mt-2">CV666 <span class="text-brand-neon">REFERRAL PROGRAM</span> & VIP <span class="text-brand-gold">REWARDS</span></h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Referral Card -->
+                <div class="bg-gradient-to-br from-brand-card via-[#0f172a] to-[#0a0f1d] border border-brand-gold/30 rounded-2xl p-8 shadow-2xl hover:shadow-brand-gold/20 transition duration-300 group">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-16 h-16 bg-brand-gold/20 rounded-full flex items-center justify-center text-3xl group-hover:scale-110 transition">👥</div>
+                        <h3 class="text-2xl md:text-3xl font-gaming font-bold text-white">Referral Program</h3>
+                    </div>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        CV666's Referral Program lets you <span class="text-brand-gold font-bold">earn extra while enjoying your favorite games</span>. Share your unique referral link with friends.
+                    </p>
+                    <button onclick="window.location.href='https://www.cv666com.org/register?r=rtz7656'" class="w-full bg-gradient-to-r from-fuchsia-500 via-purple-500 to-cyan-400 text-white font-black py-3 rounded-lg hover:shadow-lg hover:shadow-fuchsia-500/30 transform hover:scale-105 transition">GET REFERRAL LINK</button>
+                </div>
+
+                <!-- VIP Card -->
+                <div class="bg-gradient-to-br from-brand-card via-[#0f172a] to-[#0a0f1d] border border-brand-neon/30 rounded-2xl p-8 shadow-2xl hover:shadow-brand-neon/20 transition duration-300 group">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-16 h-16 bg-brand-neon/20 rounded-full flex items-center justify-center text-3xl group-hover:scale-110 transition">👑</div>
+                        <h3 class="text-2xl md:text-3xl font-gaming font-bold text-white">VIP Rewards System</h3>
+                    </div>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        Active players benefit from our <span class="text-brand-neon font-bold">VIP Rewards System</span>. Level up your VIP status, unlocking bigger bonuses.
+                    </p>
+                    <button onclick="window.location.href='https://www.cv666com.org/register?r=rtz7656'" class="w-full bg-gradient-to-r from-fuchsia-500 via-purple-500 to-cyan-400 text-white font-black py-3 rounded-lg hover:shadow-lg hover:shadow-fuchsia-500/30 transform hover:scale-105 transition">CHECK VIP STATUS</button>
+                </div>
+            </div>
+
+            <div class="mt-12 bg-gradient-to-r from-brand-gold/20 via-brand-purple/20 to-brand-neon/20 border border-brand-gold/30 rounded-2xl p-8 text-center">
+                <p class="text-gray-300 mb-4">Combined referral and VIP rewards can reach up to</p>
+                <div class="text-5xl md:text-6xl font-gaming font-bold text-transparent bg-clip-text bg-gradient-to-r from-brand-gold via-brand-neon to-brand-purple mb-4">BDT 1,890,000</div>
+                <p class="text-lg text-gray-300"><span class="text-brand-gold font-bold">Play, invite friends, and climb the VIP levels</span></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GAMES -->
+    <section id="games" class="py-20 relative">
+        <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-brand-purple to-transparent opacity-50"></div>
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-4xl font-gaming font-bold text-white">HOT <span class="text-brand-gold">GAMES</span></h2>
+                    <p class="text-gray-400 mt-2">Most played games in Bangladesh right now</p>
+                </div>
+                <a href="#" class="hidden md:block text-brand-gold border-b border-brand-gold pb-1 hover:text-white transition">View All Games</a>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Game 1 -->
+                <div class="group relative rounded-xl overflow-hidden cursor-pointer">
+                    <img src="images/game1.webp" alt="CV666 3D Lottery" width="300" height="256" loading="lazy" class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col items-center justify-center">
+                        <button class="bg-fuchsia-500 text-white px-6 py-2 rounded-full font-bold text-sm hover:bg-cyan-400 transition">PLAY NOW</button>
+                    </div>
+                    <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black to-transparent">
+                        <p class="text-white font-bold">3D Lottery</p>
+                    </div>
+                </div>
+                <!-- Game 2 -->
+                <div class="group relative rounded-xl overflow-hidden cursor-pointer">
+                    <img src="images/game2.webp" alt="CV666 Crazy Time" width="300" height="256" loading="lazy" class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col items-center justify-center">
+                        <button class="bg-fuchsia-500 text-white px-6 py-2 rounded-full font-bold text-sm hover:bg-cyan-400 transition">PLAY NOW</button>
+                    </div>
+                    <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black to-transparent">
+                        <p class="text-white font-bold">Crazy Time</p>
+                    </div>
+                </div>
+                <!-- Game 3 -->
+                <div class="group relative rounded-xl overflow-hidden cursor-pointer">
+                    <img src="images/game3.webp" alt="CV666 Money Coming" width="300" height="256" loading="lazy" class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col items-center justify-center">
+                        <button class="bg-fuchsia-500 text-white px-6 py-2 rounded-full font-bold text-sm hover:bg-cyan-400 transition">PLAY NOW</button>
+                    </div>
+                    <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black to-transparent">
+                        <p class="text-white font-bold">Money Coming</p>
+                    </div>
+                </div>
+                <!-- Game 4 -->
+                <div class="group relative rounded-xl overflow-hidden cursor-pointer">
+                    <img src="images/game4.jpg" alt="CV666 Live Baccarat" width="300" height="256" loading="lazy" class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col items-center justify-center">
+                        <button class="bg-fuchsia-500 text-white px-6 py-2 rounded-full font-bold text-sm hover:bg-cyan-400 transition">PLAY NOW</button>
+                    </div>
+                    <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black to-transparent">
+                        <p class="text-white font-bold">Live Baccarat</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="py-20 bg-brand-card/30 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-brand-purple font-bold tracking-widest uppercase text-sm">Why Choose Us</span>
+                <h2 class="text-4xl md:text-5xl font-gaming font-bold text-white mt-2">POWERFUL <span class="text-brand-gold">FEATURES</span></h2>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                <div class="bg-brand-card/40 border border-gray-700 rounded-xl p-6 hover:border-brand-gold transition duration-300 group"><img src="images/features1.png" alt="Fast Withdrawal" width="100" height="100" class="w-full h-auto group-hover:scale-110 transition"></div>
+                <div class="bg-brand-card/40 border border-gray-700 rounded-xl p-6 hover:border-brand-gold transition duration-300 group"><img src="images/features16.png" alt="Support" width="100" height="100" class="w-full h-auto group-hover:scale-110 transition"></div>
+                <div class="bg-brand-card/40 border border-gray-700 rounded-xl p-6 hover:border-brand-gold transition duration-300 group"><img src="images/features3.png" alt="Secure" width="100" height="100" class="w-full h-auto group-hover:scale-110 transition"></div>
+                <div class="bg-brand-card/40 border border-gray-700 rounded-xl p-6 hover:border-brand-gold transition duration-300 group"><img src="images/features4.png" alt="Mobile" width="100" height="100" class="w-full h-auto group-hover:scale-110 transition"></div>
+                <div class="bg-brand-card/40 border border-gray-700 rounded-xl p-6 hover:border-brand-gold transition duration-300 group"><img src="images/features5.png" alt="Payment" width="100" height="100" class="w-full h-auto group-hover:scale-110 transition"></div>
+                <div class="bg-brand-card/40 border border-gray-700 rounded-xl p-6 hover:border-brand-gold transition duration-300 group"><img src="images/features6.png" alt="Fair Play" width="100" height="100" class="w-full h-auto group-hover:scale-110 transition"></div>
+                <div class="bg-brand-card/40 border border-gray-700 rounded-xl p-6 hover:border-brand-gold transition duration-300 group"><img src="images/features7.png" alt="Jackpot" width="100" height="100" class="w-full h-auto group-hover:scale-110 transition"></div>
+                <div class="bg-brand-card/40 border border-gray-700 rounded-xl p-6 hover:border-brand-gold transition duration-300 group"><img src="images/features8.png" alt="Rewards" width="100" height="100" class="w-full h-auto group-hover:scale-110 transition"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WITHDRAWAL & SUPPORT -->
+    <section class="py-20 bg-gradient-to-b from-[#080e1b] to-brand-card/30 relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-gaming font-bold text-white mt-2">FAST <span class="text-brand-gold">WITHDRAWALS</span> & 24/7 <span class="text-brand-neon">SUPPORT</span></h2>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+                <div class="bg-brand-card border border-brand-gold/30 rounded-2xl p-8 hover:border-brand-gold transition"><h3 class="text-2xl font-gaming font-bold text-white">Lightning Fast Withdrawals</h3><p class="text-gray-300 mt-4">At CV666, your winnings are in safe hands. Automated processing ensures you get your money in minutes.</p></div>
+                <div class="bg-brand-card border border-brand-neon/30 rounded-2xl p-8 hover:border-brand-neon transition"><h3 class="text-2xl font-gaming font-bold text-white">24/7 Customer Support</h3><p class="text-gray-300 mt-4">Any questions? Our friendly team is always ready to help via chat or email, round-the-clock.</p></div>
+            </div>
+            <div class="text-center">
+                <a href="https://www.cv666com.org/register?r=rtz7656" class="cta-primary inline-block bg-gradient-to-r from-fuchsia-500 via-purple-500 to-cyan-400 text-white font-black px-8 py-3 rounded-lg hover:shadow-lg transition" style="background:linear-gradient(90deg,#06b6d4 0%,#8b5cf6 50%,#ec4899 100%);color:#0b1020;box-shadow:0 10px 30px rgba(236,72,153,.35);">START PLAYING NOW</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAYMENT METHODS -->
+    <section class="py-20 bg-[#080e1b]">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-5xl font-gaming font-bold text-white mb-12">SAFE & <span class="text-brand-gold">SECURE</span> PAYMENTS</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-10 items-center">
+                <div class="bg-brand-card border border-gray-700 rounded-xl p-6 group"><img src="images/features10.png" alt="Bkash" width="150" height="80" class="w-full h-auto mx-auto group-hover:scale-110 transition"></div>
+                <div class="bg-brand-card border border-gray-700 rounded-xl p-6 group"><img src="images/features11.png" alt="Nagad" width="150" height="80" class="w-full h-auto mx-auto group-hover:scale-110 transition"></div>
+                <div class="bg-brand-card border border-gray-700 rounded-xl p-6 group"><img src="images/features12.png" alt="Rocket" width="150" height="80" class="w-full h-auto mx-auto group-hover:scale-110 transition"></div>
+                <div class="bg-brand-card border border-gray-700 rounded-xl p-6 group"><img src="images/features13.png" alt="Upay" width="150" height="80" class="w-full h-auto mx-auto group-hover:scale-110 transition"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW TO -->
+    <section id="how-to" class="py-20 bg-[#080e1b]">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-gaming font-bold text-white mb-16">START WINNING IN <span class="text-brand-neon">3 STEPS</span></h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+                <div class="hidden md:block absolute top-1/2 left-0 w-full h-1 bg-gray-800 -z-0 -translate-y-1/2"></div>
+                <div class="relative z-10 bg-brand-card p-8 rounded-2xl border border-gray-700 shadow-xl"><div class="w-16 h-16 bg-brand-gold text-black font-black text-2xl flex items-center justify-center rounded-full mx-auto mb-6">1</div><h3 class="text-xl font-bold text-white mb-3">Register</h3><p class="text-gray-400 text-sm">Sign up in 30 seconds.</p></div>
+                <div class="relative z-10 bg-brand-card p-8 rounded-2xl border border-gray-700 shadow-xl"><div class="w-16 h-16 bg-brand-neon text-black font-black text-2xl flex items-center justify-center rounded-full mx-auto mb-6">2</div><h3 class="text-xl font-bold text-white mb-3">Deposit</h3><p class="text-gray-400 text-sm">Use Bkash, Nagad or Rocket.</p></div>
+                <div class="relative z-10 bg-brand-card p-8 rounded-2xl border border-gray-700 shadow-xl"><div class="w-16 h-16 bg-brand-purple text-white font-black text-2xl flex items-center justify-center rounded-full mx-auto mb-6">3</div><h3 class="text-xl font-bold text-white mb-3">Win</h3><p class="text-gray-400 text-sm">Play games and withdraw.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- APP DOWNLOAD -->
+    <section id="download" class="py-20 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="bg-gradient-to-r from-brand-card to-[#1e1b4b] rounded-3xl p-8 md:p-16 border border-brand-purple/30 flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl md:text-5xl font-gaming font-bold text-white mb-6">DOWNLOAD THE <span class="text-brand-gold">OFFICIAL APP</span></h2>
+                    <p class="text-gray-300 mb-8 text-lg">Get the smoothest experience on your mobile. Anti-lag technology, biometric login, and exclusive bonuses.</p>
+                    <div class="flex gap-4">
+                        <a href="https://www.cv666com.org/register?r=rtz7656" class="flex items-center gap-3 bg-gradient-to-r from-fuchsia-500 to-cyan-400 text-white px-6 py-3 rounded-lg font-bold"><span>🤖</span> Download Android APK</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="relative w-64 md:w-80 animate-[float_6s_ease-in-out_infinite]">
+                        <img src="images/hero-banner.webp" alt="App Screen" width="320" height="640" class="rounded-[2rem] border-8 border-black shadow-2xl relative z-10">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEO CONTENT -->
+    <article class="py-20 max-w-4xl mx-auto px-4 text-gray-400 leading-relaxed space-y-8">
+        <div class="border-l-4 border-brand-gold pl-6"><h2 class="text-3xl font-bold text-white mb-4">Why Choose CV666 Bangladesh?</h2><p>CV666 is more than just a gaming site; it is a comprehensive digital entertainment hub tailored specifically for the Bangladeshi market.</p></div>
+        <p>Whether you are a fan of high-stakes table games like Poker and Blackjack, or you prefer the instant gratification of video slots, our library of over 1,000 games has something for everyone.</p>
+        <div class="rounded-xl overflow-hidden my-8 shadow-2xl border border-gray-800"><img src="images/about-bg.webp" alt="Secure Gaming" width="800" height="400" loading="lazy" class="w-full opacity-80"></div>
+        <h3 class="text-2xl font-bold text-white">Understanding the 3D Lottery</h3>
+        <p>The 3D Lottery is one of our flagship offerings. Unlike traditional lotteries, our digital lottery allows you to pick numbers from home. Draws are held daily.</p>
+        <h3 class="text-2xl font-bold text-white">Responsible Gaming</h3>
+        <p>We are committed to responsible gaming. We provide tools that allow players to set deposit limits. Gambling should be entertainment, not a way to make money.</p>
+    </article>
+
+    <!-- BONUS STRUCTURE -->
+    <section class="py-20 bg-brand-card/50">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-12"><h2 class="text-4xl md:text-5xl font-gaming font-bold text-white mb-4">CV666 <span class="text-brand-gold">BONUS STRUCTURE</span></h2></div>
+            <div class="bg-gradient-to-b from-[#0f172a] to-[#0a0f1d] border border-brand-gold/20 rounded-2xl p-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="p-4 border border-gray-700 rounded-lg"><p class="font-bold text-white">Sign-Up Bonus</p><p class="text-gray-400 text-sm">Up to BDT 5,000.</p></div>
+                    <div class="p-4 border border-gray-700 rounded-lg"><p class="font-bold text-white">First Deposit Bonus</p><p class="text-gray-400 text-sm">Up to BDT 10,000.</p></div>
+                    <div class="p-4 border border-gray-700 rounded-lg"><p class="font-bold text-white">Wingo Streak</p><p class="text-gray-400 text-sm">Bonuses up to 100%.</p></div>
+                    <div class="p-4 border border-gray-700 rounded-lg"><p class="font-bold text-white">Daily Check-In</p><p class="text-gray-400 text-sm">Collect free rewards daily.</p></div>
+                </div>
+                <div class="text-center mt-8">
+                    <a href="https://www.cv666com.org/register?r=rtz7656" class="inline-block bg-gradient-to-r from-fuchsia-500 to-cyan-400 text-white font-black px-8 py-3 rounded-lg hover:shadow-lg transition">CLAIM BONUS</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONCLUSION -->
+    <section class="py-20 bg-gradient-to-b from-brand-card/30 to-[#02040a]">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-5xl font-gaming font-bold text-white mb-8"><span class="text-brand-gold">CONCLUSION</span></h2>
+            <p class="text-lg text-gray-300 leading-relaxed">To sum it up, CV666 is one of Bangladesh's most exciting platforms. Through the CV666 Game App, players enjoy smooth gameplay and instant access. New users are welcomed with massive bonuses. Good luck!</p>
+            <div class="mt-8">
+                <a href="https://www.cv666com.org/register?r=rtz7656" class="inline-block bg-gradient-to-r from-fuchsia-500 to-cyan-400 text-white font-black px-8 py-3 rounded-lg hover:shadow-lg transition">DOWNLOAD APP NOW</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#02040a] border-t border-gray-800 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <span class="text-3xl font-gaming font-bold text-white">CV<span class="text-brand-gold">666</span></span>
+                    <p class="text-gray-500 mt-4 max-w-xs">The #1 Gaming Platform in Bangladesh. Safe, Secure, and Instant Payouts.</p>
+                </div>
+                <div><h4 class="text-white font-bold mb-4 uppercase text-sm">Quick Links</h4><ul class="space-y-2 text-sm text-gray-500"><li><a href="#home" class="hover:text-brand-gold">Home</a></li><li><a href="#games" class="hover:text-brand-gold">Games</a></li><li><a href="#download" class="hover:text-brand-gold">App</a></li></ul></div>
+                <div><h4 class="text-white font-bold mb-4 uppercase text-sm">Support</h4><ul class="space-y-2 text-sm text-gray-500"><li><a href="#" class="hover:text-brand-gold">Live Chat</a></li><li><a href="#" class="hover:text-brand-gold">Telegram</a></li></ul></div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center"><p class="text-gray-600 text-sm">&copy; 2024 CV666. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script>
+        // Scroll Spy & Navbar
+        const sections = document.querySelectorAll('section, header');
+        const navLinks = document.querySelectorAll('.nav-link');
+        const navbar = document.getElementById('navbar');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= (sectionTop - 150)) {
+                    current = section.getAttribute('id');
+                }
+            });
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').includes(current)) link.classList.add('active');
+            });
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-lg');
+                navbar.classList.replace('top-[38px]', 'top-0');
+            } else {
+                navbar.classList.remove('shadow-lg');
+                navbar.classList.replace('top-0', 'top-[38px]');
+            }
+        });
+
+        // Banner Slider
+        const sliderTrack = document.getElementById('sliderTrack');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const dots = document.querySelectorAll('.slider-dot');
+        let currentSlide = 0;
+        const totalSlides = 8;
+
+        function updateSlider() {
+            sliderTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
+            dots.forEach((dot, index) => {
+                if (index === currentSlide) {
+                    dot.classList.add('bg-fuchsia-500');
+                    dot.classList.remove('bg-gray-600');
+                } else {
+                    dot.classList.remove('bg-fuchsia-500');
+                    dot.classList.add('bg-gray-600');
+                }
+            });
+        }
+
+        nextBtn.addEventListener('click', () => {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            updateSlider();
+        });
+        prevBtn.addEventListener('click', () => {
+            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+            updateSlider();
+        });
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                currentSlide = index;
+                updateSlider();
+            });
+        });
+
+        // Optimized Auto Play
+        setInterval(() => {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            requestAnimationFrame(updateSlider);
+        }, 5000);
+        
+        // PWA Registration
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/service-worker.js').catch(err => console.log('SW failed', err));
+            });
+        }
+    </script>
+</body>
+</html>
